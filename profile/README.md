@@ -23,6 +23,7 @@ Data architecture, data linkage and synthetic data, causal inference, and privac
 - Website: [www.unconfoundlabs.com](https://www.unconfoundlabs.com)
 - Build log: [unconfoundlabs.com/notes](https://www.unconfoundlabs.com/notes)
 - X: [@Unconfoundlabs](https://x.com/Unconfoundlabs)
+- LinkedIn: [Unconfound Labs](https://www.linkedin.com/company/unconfound-labs)
 - Contact: hello@unconfoundlabs.com
 
 Baltimore, MD · Est. 2026
